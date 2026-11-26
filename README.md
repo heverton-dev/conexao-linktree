@@ -30,8 +30,10 @@ A aplicação conta com dois perfis de usuários com restrições rígidas basea
 
 ### 2.1 Credenciais Predefinidas (Ambiente Conexão 2026)
 
-* **SUPER ADMIN:** `hevertoneduardoperes@gmail.com` / `@#Khen741963`
-* **ADMIN DA EMPRESA:** `admin@conexao.com.br` / `Conexao@2026`
+> **[SEGURANCA] Removido em 2026-11-26 pelo processo n00 Kraften/REA:** este repositorio e PUBLICO no GitHub e continha e-mail e senha reais do Super Admin e do Admin da Empresa em texto claro. Troque as duas senhas no Supabase Auth imediatamente e guarde credenciais apenas em um gerenciador de segredos.
+
+* **SUPER ADMIN:** e-mail e senha movidos para o gerenciador de segredos da equipe.
+* **ADMIN DA EMPRESA:** e-mail e senha movidos para o gerenciador de segredos da equipe.
 
 ### 2.2 Tabela de Níveis de Acesso (RBAC)
 
